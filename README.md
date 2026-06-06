@@ -316,8 +316,6 @@ Para mejorar el sistema se podrían implementar las siguientes funciones:
 ## Integrantes
 
 * Lion Caballero
-* Diego Colimba
-* Julian Piedra
 
 ---
 
